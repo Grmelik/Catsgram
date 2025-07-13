@@ -11,6 +11,8 @@ public class Image {
     private String originalFileName;
     private String filePath;
 
+    public Image(){};
+
     public Image(Long id, long postId, String originalFileName, String filePath) {
         this.id = id;
         this.postId = postId;

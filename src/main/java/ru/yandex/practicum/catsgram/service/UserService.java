@@ -56,12 +56,9 @@ public class UserService {
     }
 
 /*    public Optional<Long> findUserById(Long id) {
-        log.info("===============================================================================================");
         if (users.containsKey(id)) {
-            log.info("findUserById. user id = {}", id);
             return Optional.of(id);
         } else {
-            log.info("findUserById. Not user with id = {}", id);
             return Optional.empty();
         }
     }*/
